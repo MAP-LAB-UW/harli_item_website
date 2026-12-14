@@ -9,12 +9,12 @@ const clusters = {
         {
           id: "A1",
           description:
-            "Students can identify the relevant forces exerted on an object.",
+            "Students can identify the sources of all the relevant forces on an object.",
         },
         {
           id: "A2",
           description:
-            "Students can correctly identify the direction of all relevant forces.",
+            "Students can correctly identify the direction(s) in which all the relevant forces are acting.",
         },
         {
           id: "A3",
@@ -24,7 +24,7 @@ const clusters = {
         {
           id: "A4",
           description:
-            "Students correctly describe how forces work together when resistance forces are involved.",
+            "Students correctly describe how forces work together, when resistance forces are involved.",
         },
       ],
 
@@ -41,16 +41,16 @@ const clusters = {
         },
         {
           id: "B7",
-          description: "Force is not differentiated from energy.",
+          description: "An energy source is identified as a force.",
         },
         {
           id: "B8",
           description:
-            "A passive object cannot exert a force even though it touches the other object.",
+            "Passive objects cannot exert a force even though they touch another object.",
         },
         {
           id: "B9",
-          description: "Motion determines the existence of force.",
+          description: "Motion determines the existence of a force or forces.",
         },
       ],
     },
@@ -521,19 +521,19 @@ const clusters = {
         {
           id: "A2",
           description:
-            "The student understands that the force pairs are equal in magnitude.",
+            "The student understands that the force pairs arise out of an interaction between two objects are equal in magnitude.",
         },
         {
           id: "A3",
           description:
-            "The student understands that the force pairs are opposite in direction.",
+            "The student understands that the force pairs arise out of an interaction between two objects are opposite in direction.",
         },
       ],
       misconceptions: [
         {
           id: "B4",
           description:
-            "Equal force pairs are identified, but both forces are shown as acting on only one of the objects in the pair",
+            "Equal force pairs are identified, but both forces are shown as acting on only one of the objects in the pair.",
         },
         {
           id: "B5",
